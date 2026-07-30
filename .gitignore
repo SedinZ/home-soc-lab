@@ -1,0 +1,16 @@
+# VM files / disk images (too large for git)
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+*.qcow2
+
+# Credentials / secrets — never commit these
+*.pem
+*.key
+secrets.*
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
